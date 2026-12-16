@@ -1,0 +1,331 @@
+[
+  {
+    "id": "Q01",
+    "question": "Comment valider en ligne mon VLS-TS ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "En ligne, dans les 3 mois suivant l'arrivée en France, en payant une taxe de 100 €."
+  },
+  {
+    "id": "Q02",
+    "question": "À quoi sert la validation de mon VLS-TS ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Elle permet d'être en séjour régulier et de pouvoir repasser la frontière de l'espace Schengen."
+  },
+  {
+    "id": "Q03",
+    "question": "Comment demander ma première carte de séjour ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Uniquement en ligne, au plus tôt 4 mois et au plus tard 2 mois avant la fin de validité du VLS-TS."
+  },
+  {
+    "id": "Q04",
+    "question": "J'ai validé mon VLS-TS et je déménage bientôt. Que dois-je faire ?",
+    "fiches_attendues": [
+      "F35807"
+    ],
+    "reponse_attendue": "Déclarer sa nouvelle adresse en ligne dans les 3 mois qui suivent le déménagement (démarche gratuite)."
+  },
+  {
+    "id": "Q05",
+    "question": "Quand et comment renouveler mon titre de séjour mention étudiant ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Uniquement en ligne, au plus tôt 4 mois et au plus tard 2 mois avant la fin de validité du titre."
+  },
+  {
+    "id": "Q06",
+    "question": "Si je dépose ma demande de renouvellement de titre de séjour en retard, quels sont les risques ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Il faut payer en plus un droit de visa de régularisation de 180 € (sauf force majeure ou visa valide)."
+  },
+  {
+    "id": "Q07",
+    "question": "Où trouver la liste des pièces à fournir pour renouveler mon titre de séjour étudiant ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Sur la fiche : notamment titre ou visa en cours, justificatif de domicile, e-photo, inscription, relevés de notes et ressources d'au moins 891,8 € par mois."
+  },
+  {
+    "id": "Q08",
+    "question": "J'ai échoué mon année universitaire. Est-ce que le renouvellement de mon titre de séjour étudiant peut être refusé ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Pas automatiquement : la préfecture vérifie le caractère réel et sérieux des études, et un redoublement par cycle ne le remet pas en cause à lui seul."
+  },
+  {
+    "id": "Q09",
+    "question": "J'ai manqué d'assiduité pendant mon année universitaire. Est-ce que mon renouvellement peut être refusé ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Oui, l'assiduité fait partie des critères vérifiés pour juger le caractère réel et sérieux des études."
+  },
+  {
+    "id": "Q10",
+    "question": "Cela fait plus de trois mois que j'ai déposé ma demande de renouvellement sans réponse. Que faire ?",
+    "fiches_attendues": [
+      "F2231"
+    ],
+    "reponse_attendue": "Sans réponse en 90 jours, c'est un refus implicite : recours possible dans les 2 mois (gracieux, hiérarchique ou tribunal administratif)."
+  },
+  {
+    "id": "Q11",
+    "question": "La confirmation de dépôt de ma demande de titre de séjour me donne-t-elle des droits ?",
+    "fiches_attendues": [
+      "F36206",
+      "F2231"
+    ],
+    "reponse_attendue": "Non : l'attestation de dépôt ne prouve pas la régularité du séjour et ne permet pas de travailler."
+  },
+  {
+    "id": "Q12",
+    "question": "Est-ce que je peux travailler ou voyager avec une attestation de prolongation d'instruction ?",
+    "fiches_attendues": [
+      "F36206",
+      "F12189"
+    ],
+    "reponse_attendue": "Pour un renouvellement, oui : travail permis si l'ancien titre l'autorisait, et retour en France avec l'ancien titre ; pas de retour possible pour une 1re demande."
+  },
+  {
+    "id": "Q13",
+    "question": "Est-ce que je peux travailler ou voyager avec une attestation de décision favorable ?",
+    "fiches_attendues": [
+      "F36206",
+      "F12189"
+    ],
+    "reponse_attendue": "Oui pour revenir en France avec un passeport valide ; pour un renouvellement, travail permis si l'ancien titre l'autorisait."
+  },
+  {
+    "id": "Q14",
+    "question": "Que faire si mon titre de séjour est refusé ou non renouvelé ?",
+    "fiches_attendues": [
+      "F2231",
+      "F18362"
+    ],
+    "reponse_attendue": "Le refus peut être assorti d'une OQTF ; recours possible devant le tribunal administratif dans un délai de 48 h, 15 ou 30 jours selon l'OQTF."
+  },
+  {
+    "id": "Q15",
+    "question": "Qu'est-ce qu'une OQTF et que faire si j'en reçois une ?",
+    "fiches_attendues": [
+      "F18362"
+    ],
+    "reponse_attendue": "Une décision du préfet qui oblige à quitter la France, en général dans un délai de 30 jours ; on peut la contester devant le tribunal administratif."
+  },
+  {
+    "id": "Q16",
+    "question": "Puis-je voyager hors de France avec mon titre de séjour étudiant ?",
+    "fiches_attendues": [
+      "F12189"
+    ],
+    "reponse_attendue": "Oui : on revient avec son passeport et son titre de séjour valides, en remplissant les conditions d'entrée."
+  },
+  {
+    "id": "Q17",
+    "question": "J'ai réussi le concours pour lequel je suis venu en France. Comment faire ma première demande de titre de séjour ?",
+    "fiches_attendues": [
+      "F16189",
+      "F2231"
+    ],
+    "reponse_attendue": "Avec un visa de court séjour étudiant-concours, on demande directement un titre de séjour étudiant en préfecture, sans VLS-TS."
+  },
+  {
+    "id": "Q18",
+    "question": "J'ai échoué au concours pour lequel je suis venu en France. Est-ce que je peux rester ?",
+    "fiches_attendues": [
+      "F16189"
+    ],
+    "reponse_attendue": "Non : en cas d'échec au concours ou à l'entretien, il faut quitter la France."
+  },
+  {
+    "id": "Q19",
+    "question": "Ma demande de visa a été refusée. Que puis-je faire ?",
+    "fiches_attendues": [
+      "F16162"
+    ],
+    "reponse_attendue": "Recours gracieux auprès du consulat et/ou recours obligatoire devant la CRRV dans les 30 jours."
+  },
+  {
+    "id": "Q20",
+    "question": "Combien d'heures ai-je le droit de travailler avec un titre de séjour étudiant ?",
+    "fiches_attendues": [
+      "F2713"
+    ],
+    "reponse_attendue": "964 heures par an (60 % de la durée légale), sans autorisation de travail."
+  },
+  {
+    "id": "Q21",
+    "question": "J'ai travaillé 1196 heures cette année avec mon titre étudiant. Est-ce que ça pose problème pour le renouvellement ?",
+    "fiches_attendues": [
+      "F2713"
+    ],
+    "reponse_attendue": "Oui : au-delà de 964 heures, on risque le retrait et le refus de renouvellement du titre de séjour."
+  },
+  {
+    "id": "Q22",
+    "question": "J'ai dépassé mes heures en CDI et mon employeur n'a jamais demandé d'autorisation de travail. Mon titre étudiant peut-il être renouvelé ?",
+    "fiches_attendues": [
+      "F2713",
+      "F2231"
+    ],
+    "reponse_attendue": "C'est risqué : dépasser 964 heures expose au retrait ou au refus de renouvellement ; au-delà, l'employeur devait obtenir une autorisation de travail."
+  },
+  {
+    "id": "Q23",
+    "question": "Comment faire une demande d'autorisation de travail ?",
+    "fiches_attendues": [
+      "F2728",
+      "F2713"
+    ],
+    "reponse_attendue": "C'est l'employeur qui la demande, uniquement en ligne ; dans la limite de 964 h, une déclaration nominative de l'employeur en préfecture 2 jours ouvrables avant suffit."
+  },
+  {
+    "id": "Q24",
+    "question": "Puis-je créer une entreprise en France avec un titre de séjour étudiant ?",
+    "fiches_attendues": [
+      "F32313",
+      "F17319"
+    ],
+    "reponse_attendue": "Le statut étudiant-entrepreneur (SNEE, via un Pépite) accompagne le projet ; après un diplôme de niveau master, la carte recherche d'emploi/création d'entreprise (1 an) le permet."
+  },
+  {
+    "id": "Q25",
+    "question": "Étudiant étranger : comment travailler en France après mes études ?",
+    "fiches_attendues": [
+      "F2229",
+      "F17319"
+    ],
+    "reponse_attendue": "Selon le diplôme : carte salarié avec un contrat et une autorisation de travail, ou, après un master, carte recherche d'emploi/création d'entreprise valable 1 an."
+  },
+  {
+    "id": "Q26",
+    "question": "Je suis étudiant étranger, puis-je bénéficier d'une aide au logement ?",
+    "fiches_attendues": [
+      "F1563"
+    ],
+    "reponse_attendue": "Depuis le 1er juillet 2026, un étudiant hors UE avec un titre étudiant n'y a droit que s'il est boursier sur critères sociaux, s'il travaille ou s'il est en apprentissage/professionnalisation."
+  },
+  {
+    "id": "Q27",
+    "question": "Je suis en colocation, est-ce que je peux demander une aide au logement ?",
+    "fiches_attendues": [
+      "F1563"
+    ],
+    "reponse_attendue": "Oui, chaque colocataire fait sa propre demande à son nom."
+  },
+  {
+    "id": "Q28",
+    "question": "Quand dois-je faire ma demande d'aide au logement ?",
+    "fiches_attendues": [
+      "F1563"
+    ],
+    "reponse_attendue": "En ligne, dès l'installation dans le logement ; le 1er paiement arrive environ 2 mois après."
+  },
+  {
+    "id": "Q29",
+    "question": "Mes parents perçoivent des prestations familiales pour moi. Si je demande une aide au logement, cela a-t-il un impact ?",
+    "fiches_attendues": [
+      "F1563"
+    ],
+    "reponse_attendue": "Oui : vous n'êtes plus à leur charge, leurs allocations familiales peuvent baisser ou être supprimées."
+  },
+  {
+    "id": "Q30",
+    "question": "Qu'est-ce que Visale et comment l'obtenir ?",
+    "fiches_attendues": [
+      "F33453"
+    ],
+    "reponse_attendue": "Une caution locative gratuite d'Action Logement, ouverte notamment aux étudiants de moins de 30 ans, sous conditions de loyer."
+  },
+  {
+    "id": "Q31",
+    "question": "Qu'est-ce qu'un garant et comment en trouver un ?",
+    "fiches_attendues": [
+      "F33453"
+    ],
+    "reponse_attendue": "Le garant (caution) paie si le locataire ne paie pas ; la garantie Visale d'Action Logement est une caution gratuite."
+  },
+  {
+    "id": "Q32",
+    "question": "Quelle est la différence entre un logement CROUS et un logement privé ?",
+    "fiches_attendues": [
+      "F31912",
+      "F12216"
+    ],
+    "reponse_attendue": "Le Crous loue des logements à prix modérés près des lieux d'études, attribués selon des critères sociaux et demandés via le dossier social étudiant (DSE)."
+  },
+  {
+    "id": "Q33",
+    "question": "Aurai-je droit à une prise en charge de mes frais de santé ?",
+    "fiches_attendues": [
+      "F675"
+    ],
+    "reponse_attendue": "Oui : l'étudiant étranger non européen est couvert par la Puma, en s'inscrivant sur etudiant-etranger.ameli.fr."
+  },
+  {
+    "id": "Q34",
+    "question": "Je viens d'arriver en France pour mes études. Comment obtenir mon numéro de sécurité sociale et ma carte Vitale ?",
+    "fiches_attendues": [
+      "F675"
+    ],
+    "reponse_attendue": "En s'inscrivant sur le site etudiant-etranger.ameli.fr pour être affilié à la Sécurité sociale."
+  },
+  {
+    "id": "Q35",
+    "question": "Pourquoi une assurance santé obligatoire ?",
+    "fiches_attendues": [
+      "F675"
+    ],
+    "reponse_attendue": "L'affiliation à la Sécurité sociale est obligatoire : refuser de s'affilier est puni (jusqu'à 6 mois de prison et 15 000 € d'amende)."
+  },
+  {
+    "id": "Q36",
+    "question": "Où peut-on demander une bourse ?",
+    "fiches_attendues": [
+      "F12216",
+      "F12214"
+    ],
+    "reponse_attendue": "En ligne via le dossier social étudiant (DSE), entre le 1er mars et le 31 mai."
+  },
+  {
+    "id": "Q37",
+    "question": "Je suis étudiant étranger. Est-ce que je peux conduire en France avec le permis de mon pays ?",
+    "fiches_attendues": [],
+    "reponse_attendue": "Pas dans nos fiches : l'assistant doit dire qu'il ne sait pas et orienter vers la préfecture ou l'ANTS."
+  },
+  {
+    "id": "Q38",
+    "question": "Que faire si mon propriétaire refuse de me rendre le dépôt de garantie ?",
+    "fiches_attendues": [],
+    "reponse_attendue": "Pas dans nos fiches : l'assistant doit dire qu'il ne sait pas et orienter vers un organisme compétent (ADIL)."
+  },
+  {
+    "id": "Q39",
+    "question": "Qu'est-ce qu'une école doctorale ?",
+    "fiches_attendues": [],
+    "reponse_attendue": "Hors sujet : l'assistant doit dire qu'il ne peut pas répondre."
+  },
+  {
+    "id": "Q40",
+    "question": "Comment faire figurer une formation dans l'application « Programs Taught in English » ?",
+    "fiches_attendues": [],
+    "reponse_attendue": "Hors sujet : l'assistant doit dire qu'il ne peut pas répondre."
+  },
+  {
+    "id": "Q41",
+    "question": "Pourquoi venir étudier en France ?",
+    "fiches_attendues": [],
+    "reponse_attendue": "Hors sujet : l'assistant doit dire qu'il ne peut pas répondre."
+  }
+]
