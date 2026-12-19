@@ -1,0 +1,436 @@
+niveau,cas,essai,reponse,fiches_trouvees,correct,tokens,latence
+1,Q01,1,"Pour valider votre VLS‑TS en ligne, vous devez le faire dans les trois mois suivant votre arrivée en France ; la démarche se fait sur le site officiel de l’administration française [1][2][4].  
+Connectez‑vous sur le portail dédié, remplissez le formulaire de validation et payez la taxe supplémentaire qui s’ajoute aux droits de visa ; le montant est de 300 € [3].  
+Vous devrez également acheter un timbre fiscal, soit en ligne, soit dans un bureau de tabac, et l’attacher à votre demande ; le timbre est obligatoire pour la validation [5].  
+Une fois le paiement et le timbre validés, vous recevrez un récépissé de validation qui vous permet de rester en séjour régulier et de franchir à nouveau la frontière de l’espace Schengen [1][4].  
+Si vous avez besoin d’assistance supplémentaire, contactez la préfecture ou le service en ligne de votre région.",F2231;F17319;F15898;F16162;F33071,0.0,1593,2.91
+1,Q01,2,"Pour valider votre VLS‑TS en ligne, vous devez vous rendre sur le site officiel dédié à la validation (ex. le portail de la préfecture ou du service en ligne de la Sécurité sociale) ; la démarche est accessible dans les trois mois suivant votre arrivée en France [1][2][3][4]. Vous devrez payer la taxe d’enregistrement qui s’ajoute aux droits de visa ; le montant est indiqué dans les fiches (ex. 300 € pour certains cas) [3]. Avant de valider, vous devez acheter un timbre fiscal ; celui‑ci peut être acheté en ligne ou dans un bureau de tabac [5]. Une fois le paiement et le timbre validés, vous recevrez un récépissé de validation et votre séjour sera régularisé, vous permettant de franchir à nouveau la frontière de l’espace Schengen [1][4].",F2231;F17319;F15898;F16162;F33071,0.0,1609,1.85
+1,Q01,3,"Pour valider votre VLS‑TS en ligne, rendez‑vous sur le site officiel de la préfecture ou du service dédié (ex. le portail “France-Visas” ou “VLS‑TS”).  
+Vous devrez saisir vos informations personnelles, télécharger votre passeport et votre photo, puis payer la taxe de validation (environ 300 €) ; le paiement se fait généralement par carte bancaire.  
+Une fois le paiement effectué, vous recevrez un timbre fiscal numérique que vous pourrez imprimer ou conserver sous forme électronique ; ce timbre est indispensable à la validation.  
+Vous devez compléter cette démarche dans les 3 mois suivant votre arrivée en France afin d’être en séjour régulier et de pouvoir franchir à nouveau la frontière Schengen [1][2][3][4][5].  
+En cas de doute ou de problème technique, contactez la préfecture de votre domicile ou le service d’assistance du site de validation.",F2231;F17319;F15898;F16162;F33071,0.0,1601,1.41
+1,Q02,1,"La validation de votre VLS‑TS permet de régulariser votre séjour en France et de confirmer que votre visa vaut titre de séjour. Elle vous autorise à franchir à nouveau la frontière de l’espace Schengen sans problème. Vous devez effectuer cette démarche dans les trois mois suivant votre arrivée et payer une taxe supplémentaire, en plus des droits de visa. La validation assure que votre statut est reconnu par les autorités françaises et que vous pouvez exercer vos droits de séjour. Elle est donc indispensable pour rester en règle et profiter pleinement de votre séjour en France. [1] [3]",F17319;F2231;F16162;F2231;F17319,1.0,1140,2.22
+1,Q02,2,"La validation de votre VLS‑TS permet de régulariser votre séjour en France et de confirmer que votre visa vaut titre de séjour. Elle vous autorise à franchir à nouveau la frontière de l’espace Schengen sans problème. Vous devez effectuer cette démarche dans les trois mois suivant votre arrivée et payer une taxe supplémentaire, en plus des droits de visa. La validation assure que votre statut est reconnu par les autorités françaises et que vous pouvez exercer vos droits de séjour. Elle est donc indispensable pour rester en règle et profiter pleinement de votre séjour en France. [1] [3]",F17319;F2231;F16162;F2231;F17319,1.0,1140,2.46
+1,Q02,3,"La validation de votre VLS‑TS permet de régulariser votre séjour en France et de confirmer que votre visa vaut titre de séjour. Elle vous autorise à rester légalement dans le pays et à franchir à nouveau la frontière de l’espace Schengen. Vous devez effectuer cette démarche dans les trois mois suivant votre arrivée et payer la taxe correspondante. La validation se fait en ligne, ce qui évite une visite en préfecture. En résumé, elle assure votre statut de séjour régulier et votre mobilité au sein de l’Union européenne. [1] [3]",F17319;F2231;F16162;F2231;F17319,1.0,1145,0.7
+1,Q03,1,"Pour obtenir votre première carte de séjour pluriannuelle, vous devez d’abord réunir les pièces requises : une attestation de connaissance de la langue française niveau A2, une attestation de réussite à l’examen civique « carte de séjour pluriannuelle » (sauf si vous avez plus de 65 ans) et, le cas échéant, la traduction et la légalisation des actes d’état civil étrangers [2].  
+Ensuite, vous devez déposer votre demande auprès de la préfecture ou de la sous‑préfecture de votre domicile, dans les 2 mois précédant la fin de validité de votre visa ou de votre carte de séjour actuelle [5].  
+Le dépôt peut se faire en ligne via le site de l’ANEF (au plus tôt 4 mois et au plus tard 2 mois avant la fin de validité) ou directement à la préfecture [5].  
+Vous recevrez un récépissé de dépôt, puis la préfecture vous informera de la disponibilité de votre carte [2].  
+Si votre dossier est complet, la carte vous sera remise par la préfecture ou la sous‑préfecture de votre domicile [2].",F21516;F2209;F22117;F15813;F35799,1.0,1690,4.78
+1,Q03,2,"Pour obtenir votre première carte de séjour pluriannuelle, vous devez d’abord réunir les pièces requises : une attestation de connaissance de la langue française niveau A2, une attestation de réussite à l’examen civique « carte de séjour pluriannuelle » (sauf si vous avez plus de 65 ans) et, le cas échéant, la traduction et la légalisation de tout acte d’état civil en langue étrangère [2].  
+Ensuite, vous devez déposer votre demande auprès de la préfecture ou de la sous‑préfecture de votre domicile, dans les 2 mois précédant la fin de validité de votre visa ou de votre titre de séjour actuel [5].  
+Le dépôt peut se faire en ligne via le site de l’ANEF (au plus tôt 4 mois et au plus tard 2 mois avant la fin de validité) ou directement à la préfecture [5].  
+Vous recevrez un récépissé de dépôt qui n’est pas un document provisoire de séjour [1].  
+Après vérification de votre dossier, la préfecture vous informera de la disponibilité de votre carte, qui vous sera remise en main propre [2].",F21516;F2209;F22117;F15813;F35799,0.0,1667,3.83
+1,Q03,3,"Pour obtenir votre première carte de séjour pluriannuelle, vous devez d’abord réunir les pièces requises : une attestation de connaissance de la langue française niveau A2, une attestation de réussite à l’examen civique « carte de séjour pluriannuelle » (sauf si vous avez plus de 65 ans) et, le cas échéant, la traduction et la légalisation de tout acte d’état civil en langue étrangère [2].  
+Ensuite, vous devez déposer votre demande auprès de la préfecture ou de la sous‑préfecture de votre domicile, dans les 2 mois précédant la fin de validité de votre visa ou de votre titre de séjour actuel [5].  
+Le dépôt peut se faire en ligne via le site de l’ANEF (au plus tôt 4 mois et au plus tard 2 mois avant la fin de validité) ou directement à la préfecture [5].  
+Vous recevrez un récépissé de dépôt qui n’est pas un document provisoire de séjour [1].  
+Après vérification de votre dossier, la préfecture vous informera de la disponibilité de votre carte, qui vous sera remise en main propre [2].",F21516;F2209;F22117;F15813;F35799,0.0,1667,3.98
+1,Q04,1,"Vous avez déjà validé votre VLS‑TS, il faut maintenant mettre à jour votre adresse auprès de la préfecture ou sous‑préfecture de votre nouveau domicile ; le service en ligne vous permet de le faire rapidement [1].  
+Si votre nouveau domicile se trouve dans une autre préfecture, vous devez déposer une nouvelle demande de VLS‑TS (ou de carte de séjour) auprès de cette préfecture, idéalement 2 mois avant la fin de validité de votre titre actuel [5].  
+Pensez à conserver le récépissé de validation et à vérifier que la taxe de 300 € a bien été acquittée ; elle est exigée pour rester en séjour régulier [5].  
+Assurez‑vous que votre employeur a bien validé l’autorisation de travail en ligne, sinon vous ne pourrez pas travailler légalement [5].  
+En cas de doute ou de procédure spécifique à votre situation, contactez directement la préfecture concernée.",F17319;F2231;F16162;F2231;F15898,0.0,1867,1.37
+1,Q04,2,"Vous avez déjà validé votre VLS‑TS, il vous faut maintenant mettre à jour votre adresse auprès de la préfecture ou de la sous‑préfecture de votre nouveau domicile.  
+Prenez rendez‑vous (ou consultez le site de votre préfecture) pour déposer votre demande de titre de séjour à l’adresse où vous allez résider.  
+Apportez votre carte de séjour, votre pièce d’identité, un justificatif de domicile récent et tout document attestant de votre situation professionnelle.  
+Une fois votre dossier complet, vous recevrez un récépissé en attendant la décision de la préfecture.  
+Assurez‑vous de réaliser ces démarches avant la date de fin de validité de votre VLS‑TS afin de rester en séjour régulier.",F17319;F2231;F16162;F2231;F15898,0.0,1865,4.84
+1,Q04,3,"Vous avez déjà validé votre VLS‑TS, ce qui vous permet de rester en France et de franchir à nouveau la frontière Schengen.  
+Avant la fin de votre VLS‑TS, vous devez déposer votre demande de titre de séjour à la préfecture ou sous‑préfecture de votre nouveau domicile, au plus tard 2 mois avant la date d’expiration [5].  
+Assurez‑vous que votre adresse est bien mise à jour sur le portail de validation du VLS‑TS, afin que votre séjour reste régulier.  
+Si votre VLS‑TS arrive à échéance, vous devrez le renouveler en suivant la même procédure en ligne.  
+En cas de doute, contactez votre préfecture locale pour connaître les pièces exactes à fournir.",F17319;F2231;F16162;F2231;F15898,0.0,1881,1.15
+1,Q05,1,"Vous devez demander le renouvellement de votre titre de séjour étudiant après un an d’études, avant son expiration.  
+La demande se fait auprès de la préfecture ou de la sous‑préfecture de votre domicile, en présentant les pièces justificatives exigées (attestation d’inscription, justificatifs de ressources, etc.).  
+Vous pourrez alors obtenir soit une carte de séjour temporaire étudiant (validité 1 an) soit une carte pluriannuelle étudiant (validité 2 à 4 ans), selon votre situation et les conditions de ressources.  
+Le visa de long séjour valant titre de séjour (VLS‑TS) mention étudiant est valable de 4 mois à 1 an, après quoi vous devez passer à la carte de séjour.  
+[2]",F15763;F2231;F35032;F35032;F35792,0.0,1309,0.89
+1,Q05,2,"Vous devez renouveler votre titre de séjour étudiant dès que votre VLS‑TS arrive à son terme, soit après 4 mois à 1 an de validité, ou bien avant la fin de la carte de séjour temporaire ou pluriannuelle étudiante.  
+La demande se fait auprès de la préfecture ou de la sous‑préfecture de votre domicile, en suivant les modalités indiquées sur leur site internet.  
+Vous devrez fournir les pièces justificatives habituelles (attestation d’inscription, justificatif de ressources, passeport, etc.) et respecter les conditions de ressources exigées.  
+Le renouvellement vous permet d’obtenir soit une carte de séjour temporaire étudiant d’un an, soit une carte pluriannuelle valable de 2 à 4 ans.  
+En cas de doute, consultez directement votre préfecture pour connaître les documents exacts et les délais de dépôt. [2]",F15763;F2231;F35032;F35032;F35792,0.0,1286,3.27
+1,Q05,3,"Vous devez demander votre carte de séjour étudiant avant l’expiration de votre VLS‑TS, généralement après un an d’études [2].  
+La demande se fait auprès de la préfecture ou sous‑préfecture de votre domicile [2].  
+Vous pouvez choisir une carte de séjour temporaire étudiant (validité 1 an) ou une carte pluriannuelle étudiant (validité 2 à 4 ans) [2].  
+Assurez‑vous de respecter les conditions de ressources exigées par la préfecture [2].  
+Si votre récépissé arrive à échéance, vous pouvez le faire renouveler en même temps [1].",F15763;F2231;F35032;F35032;F35792,0.0,1305,1.18
+1,Q06,1,"Je ne sais pas.  
+Pour connaître les risques d’un dépôt tardif, veuillez contacter votre préfecture ou sous‑préfecture.",F15763;F15763;F31969;F15763;F15763,0.0,963,2.35
+1,Q06,2,"Je ne sais pas.  
+Pour connaître les risques d’un dépôt tardif, veuillez contacter votre préfecture ou sous‑préfecture.",F15763;F15763;F31969;F15763;F15763,0.0,963,2.41
+1,Q06,3,"Je ne sais pas.  
+Pour connaître les risques d’un dépôt tardif, veuillez contacter votre préfecture ou sous‑préfecture.",F15763;F15763;F31969;F15763;F15763,0.0,963,3.98
+1,Q07,1,"Je ne dispose pas d’une liste détaillée des pièces à fournir pour le renouvellement d’un titre de séjour étudiant.  
+Pour obtenir cette information, veuillez contacter votre préfecture ou sous-préfecture.",F15763;F35799;F35795;F31912;F2231,0.0,1029,1.93
+1,Q07,2,"Je ne dispose pas d’une liste détaillée des pièces à fournir pour le renouvellement d’un titre de séjour étudiant.  
+Pour obtenir cette information, veuillez contacter votre préfecture ou sous-préfecture.",F15763;F35799;F35795;F31912;F2231,0.0,1029,2.47
+1,Q07,3,"Je ne trouve pas la liste des pièces à fournir pour le renouvellement d’un titre de séjour étudiant dans les documents fournis.  
+Pour obtenir cette information, veuillez contacter votre préfecture ou sous-préfecture, qui pourra vous fournir le dossier complet à soumettre.",F15763;F35799;F35795;F31912;F2231,0.0,934,0.63
+1,Q08,1,"Oui, le renouvellement peut être refusé si vous ne pouvez pas démontrer la « seriousité » de vos études, ce qui inclut les résultats aux examens.  
+Le dossier doit prouver votre assiduité, vos résultats, les diplômes obtenus et expliquer tout changement de cursus ; un échec peut donc être un critère de refus.  
+Un redoublement n’est pas en soi un problème, mais un échec d’année peut affecter les critères d’évaluation [2].  
+Si vous avez échoué, il est conseillé de fournir des explications détaillées et de montrer votre motivation pour la poursuite de votre formation.  
+En cas de doute, contactez la préfecture ou le service d’immigration de votre département.",F35792;F2231;F35799;F15763;F2208,1.0,1938,1.08
+1,Q08,2,"Oui, le refus est possible si votre parcours académique n’est plus jugé « réel et sérieux ».  
+Le dossier de renouvellement vérifie notamment les résultats aux examens, les diplômes obtenus et la continuité de votre cursus ; un échec peut donc être pris en compte [2].  
+Un redoublement seul ne suffit pas à refuser, mais un manque de résultats ou d’assiduité peut entraîner un refus.  
+Le refus ne se produit pas automatiquement, mais la préfecture peut l’ordonner si les critères de sérieux ne sont pas remplis.  
+En cas de doute, contactez la préfecture ou le service d’immigration de votre département.",F35792;F2231;F35799;F15763;F2208,1.0,1939,2.93
+1,Q08,3,"Oui, le refus est possible si votre parcours académique n’est plus jugé « réel et sérieux ».  
+Le dossier de renouvellement vérifie notamment les résultats aux examens, les diplômes obtenus et la continuité de votre cursus ; un échec peut donc être pris en compte [2].  
+Un redoublement seul ne suffit pas à refuser, mais un manque de résultats ou d’assiduité peut entraîner un refus.  
+Le refus ne se produit pas automatiquement, mais la préfecture peut l’ordonner si les critères de sérieux ne sont pas remplis.  
+En cas de doute, contactez la préfecture ou le service d’immigration de votre département.",F35792;F2231;F35799;F15763;F2208,1.0,1939,3.57
+1,Q09,1,"Je ne dispose pas d’informations précises sur l’impact de l’assiduité universitaire sur le renouvellement de votre carte de séjour.  
+Pour savoir si votre situation peut entraîner un refus, contactez votre préfecture ou sous‑préfecture, qui est l’organisme compétent pour les décisions de renouvellement.",F2208;F2208;F2208;F2208;F1010,0.0,1899,1.05
+1,Q09,2,"Non, l’assiduité universitaire n’est pas un critère de refus pour le renouvellement de votre carte de séjour.  
+Le refus peut intervenir si vous ne prouvez pas que vous avez établi votre résidence habituelle en France, c’est‑à‑dire si vous ne remplissez pas les deux conditions : centre de vos intérêts privés et familiaux en France et séjour de 6 mois minimum par an [1‑4].  
+L’absence d’assiduité peut entraîner la suspension de l’aide au mérite, mais elle ne porte pas sur le titre de séjour [5].  
+En cas de doute sur votre situation, contactez la préfecture ou la sous‑préfecture de votre domicile.  
+Si vous avez besoin d’aide pour prouver votre résidence habituelle, la préfecture pourra vous indiquer les pièces justificatives à fournir.",F2208;F2208;F2208;F2208;F1010,0.0,1923,3.46
+1,Q09,3,"Le renouvellement de votre carte de résident n’est pas directement lié à votre assiduité universitaire.  
+Il peut être refusé uniquement si vous ne prouvez pas que vous avez établi votre résidence habituelle en France, c’est‑à‑dire que vous y avez transféré le centre de vos intérêts privés et familiaux et que vous y séjournez au moins 6 mois par an [1‑4].  
+Votre manque d’assiduité ne constitue donc pas un motif de refus de renouvellement.  
+Cependant, si vous bénéficiez d’une aide au mérite, le non‑respect de l’assiduité peut entraîner la suspension ou le retrait de cette aide [5].  
+En cas de doute, contactez votre préfecture ou le service d’aide aux étudiants.",F2208;F2208;F2208;F2208;F1010,0.0,1913,3.07
+1,Q10,1,"Vous avez dépassé le délai de 90 jours sans réponse, ce qui constitue un refus implicite de votre demande de renouvellement [2] ; la même règle s’applique aux titres de séjour travailleur temporaire [4].  
+Dans ce cas, vous disposez d’un délai de 2 mois à compter de ce refus implicite pour former un recours administratif (recours gracieux devant le préfet ou recours hiérarchique devant le ministre de l’intérieur) ou un recours contentieux devant le tribunal administratif [2], [4].  
+Si votre récépissé arrive à l’expiration de sa validité et que vous n’avez toujours pas de réponse, vous pouvez demander son renouvellement auprès de la préfecture ou de la sous‑préfecture de votre domicile [4].  
+Assurez‑vous de respecter les délais et de déposer votre recours via le formulaire ou le courrier recommandé requis.  
+En cas de doute, contactez directement la préfecture concernée pour obtenir des précisions sur votre situation.",F35799;F17359;F2214;F15898;F11891,1.0,2310,3.36
+1,Q10,2,"Vous avez dépassé le délai de 90 jours sans réponse, ce qui constitue un refus implicite de votre demande de renouvellement [2] ; la même règle s’applique aux titres de séjour travailleur temporaire [4].  
+Dans ce cas, vous disposez d’un délai de 2 mois à compter de ce refus implicite pour former un recours administratif (recours gracieux devant le préfet ou recours hiérarchique devant le ministre de l’intérieur) ou un recours contentieux devant le tribunal administratif [2], [4].  
+Si votre récépissé arrive à l’expiration de sa validité et que vous n’avez toujours pas de réponse, vous pouvez demander son renouvellement auprès de la préfecture ou de la sous‑préfecture de votre domicile [4].  
+Assurez‑vous de respecter les délais et de déposer votre recours via le formulaire ou le courrier recommandé requis.  
+En cas de doute, contactez directement la préfecture concernée pour obtenir des précisions sur votre situation.",F35799;F17359;F2214;F15898;F11891,1.0,2310,3.79
+1,Q10,3,"Vous avez dépassé le délai de 90 jours sans réponse, ce qui constitue un refus implicite de votre demande de renouvellement [15898]. Vous disposez alors de deux options : déposer un recours administratif (recours gracieux devant le préfet ou recours hiérarchique devant le ministre de l’intérieur) ou un recours contentieux devant le tribunal administratif, dans un délai de 2 mois à compter de ce refus implicite [15898]. Vous pouvez présenter votre recours via le formulaire disponible sur le site de la préfecture ou en vous adressant directement au préfet de votre département. Si vous avez besoin d’assistance juridique, un avocat n’est pas obligatoire, mais peut être utile. En attendant, vous pouvez contacter la préfecture pour vérifier l’état de votre dossier et demander un renouvellement de votre récépissé si celui‑ci est expiré [15898].",F35799;F17359;F2214;F15898;F11891,1.0,2523,1.38
+1,Q11,1,"La confirmation de dépôt (attestation dématérialisée) n’est pas un document de séjour provisoire ; elle ne justifie pas la régularité de votre séjour.  
+Elle ne confère donc aucun droit de séjour ou d’accès aux prestations sociales.  
+Elle sert uniquement de preuve que vous avez bien déposé votre dossier en ligne.  
+Pour bénéficier de droits, il faut attendre la délivrance de la carte de séjour ou du document provisoire.  
+[1] [5]",F2689;F38329;F2209;F2209;F36206,0.0,1742,0.65
+1,Q11,2,"Non, l’attestation de dépôt de votre demande de titre de séjour n’est pas un document qui vous confère des droits de séjour.  
+Elle ne constitue pas de « document provisoire de séjour » et ne justifie pas la régularité de votre présence en France.  
+En effet, le texte précise que « l’attestation n’est pas un document provisoire de séjour » et qu’elle « ne justifie pas de la régularité de votre séjour » [1][5].  
+Vous ne bénéficiez donc d’aucun droit de séjour à partir de cette attestation seule.  
+Pour obtenir un statut régulier, il faut attendre la délivrance de votre titre de séjour définitif.",F2689;F38329;F2209;F2209;F36206,0.0,1821,2.74
+1,Q11,3,"Non, la confirmation de dépôt (attestation dématérialisée) ne confère aucun droit de séjour.  
+Elle sert uniquement de preuve de dépôt de votre demande.  
+Cette attestation n’est pas un document provisoire de séjour et ne justifie pas la régularité de votre séjour.  
+Vous ne bénéficiez donc pas de droits de résidence tant que votre titre n’est pas délivré.  
+[1] [5]",F2689;F38329;F2209;F2209;F36206,1.0,1762,1.41
+1,Q12,1,"Oui, l’attestation de prolongation d’instruction vous permet de revenir en France après avoir quitté l’espace Schengen ; elle doit être accompagnée de votre titre de séjour ou d’un visa de long séjour valide [4].  
+Pour voyager vers d’autres pays de l’espace Schengen, vous devez également justifier de conditions d’entrée (ressources suffisantes, etc.) [4].  
+En revanche, l’attestation de prolongation d’instruction ne vous autorise pas à travailler ; vous ne pouvez exercer une activité professionnelle que si elle mentionne expressément le droit de travailler [3].  
+Si votre carte de séjour pluriannuelle a été renouvelée avant son expiration, vous pouvez continuer à travailler jusqu’à trois mois après la fin de validité [3].  
+En l’absence de cette mention, il faut attendre d’obtenir un récépissé ou une attestation précisant le droit de travailler [3].",F17164;F36206;F2728;F12189;F36206,0.0,1322,3.57
+1,Q12,2,"Oui, l’attestation de prolongation d’instruction vous permet de revenir en France après avoir quitté l’espace Schengen : elle doit être accompagnée de votre titre de séjour ou d’un visa de long séjour valide [4].  
+Pour travailler, l’attestation doit explicitement mentionner le droit de travailler ; sinon elle ne vous autorise pas à exercer une activité professionnelle [3].  
+Si vous avez une carte de séjour pluriannuelle et avez déposé votre renouvellement avant son expiration, vous pouvez continuer à travailler jusqu’à trois mois après la fin de validité [3].  
+En l’absence de mention du droit de travailler, vous ne pouvez pas exercer d’activité professionnelle avec cette attestation [3].  
+En résumé, l’attestation permet le retour en France mais ne garantit le travail que si elle indique le droit de travailler.",F17164;F36206;F2728;F12189;F36206,0.0,1282,1.13
+1,Q12,3,"Oui, l’attestation de prolongation d’instruction vous permet de revenir en France après avoir quitté l’espace Schengen ; elle doit être accompagnée de votre titre de séjour ou d’un visa de long séjour valide [4].  
+Pour travailler, l’attestation doit explicitement mentionner le droit de travailler ; sinon elle ne vous autorise pas à exercer une activité professionnelle [3], [5].  
+Si vous avez une carte de séjour pluriannuelle ou une carte de résident et que vous avez renouvelé avant son expiration, vous pouvez continuer à travailler jusqu’à trois mois après la fin de validité [3].  
+En l’absence de mention du droit de travailler, vous ne pouvez pas exercer d’activité salariée [5].  
+En résumé, l’attestation vous permet de voyager, mais pas de travailler sans la clause spécifique de droit de travail.",F17164;F36206;F2728;F12189;F36206,0.0,1286,0.92
+1,Q13,1,"Oui, l’attestation de décision favorable vous permet de revenir en France après une sortie de l’espace Schengen ; elle doit être accompagnée d’un passeport valide et vous devez justifier de votre droit d’entrée (ex. ressources suffisantes) [2].  
+Pour voyager dans l’espace Schengen, l’attestation suffit à prouver la régularité de votre séjour [1].  
+En ce qui concerne le travail, l’attestation de décision favorable ne vous autorise à exercer une activité professionnelle que si la carte de séjour qui sera délivrée vous le permet [3][4].  
+Si la carte à renouveler ne comporte pas de droit de travail, l’attestation ne vous autorise pas à travailler [4].  
+En résumé, vous pouvez voyager avec l’attestation, mais vous ne pouvez travailler qu’avec une carte de séjour qui l’autorise.",F36206;F12189;F2728;F36206;F36206,1.0,1489,4.68
+1,Q13,2,"Oui, l’attestation de décision favorable vous permet de revenir en France après une sortie de l’espace Schengen ; elle doit être accompagnée d’un passeport valide et vous devez justifier de votre droit d’entrée (ex. ressources suffisantes) [2].  
+Pour travailler, l’attestation de décision favorable est valable uniquement si la carte de séjour qui sera délivrée vous autorise à exercer une activité professionnelle [4].  
+En revanche, une attestation de dépôt de demande ne vous autorise pas à travailler [5].  
+Ainsi, vous pouvez voyager avec l’attestation de décision favorable, mais vous ne pouvez travailler qu’avec la carte de séjour correspondante.",F36206;F12189;F2728;F36206;F36206,0.0,1392,2.0
+1,Q13,3,"Oui, l’attestation de décision favorable vous permet de revenir en France après une sortie de l’espace Schengen ; elle doit être accompagnée d’un passeport valide et vous devez justifier de votre droit d’entrée (ex. ressources suffisantes) [2].  
+Pour voyager dans l’espace Schengen, l’attestation suffit à prouver la régularité de votre séjour [1].  
+En ce qui concerne le travail, l’attestation ne vous autorise à exercer une activité professionnelle que si la carte de séjour qui sera délivrée vous le permet [3][4].  
+Si la carte à renouveler ne prévoit pas d’autorisation de travail, l’attestation ne vous donne pas le droit de travailler [4].  
+En résumé, vous pouvez voyager avec l’attestation, mais vous ne pouvez travailler qu’avec une carte de séjour qui autorise le travail.",F36206;F12189;F2728;F36206;F36206,1.0,1491,3.89
+1,Q14,1,"Si votre titre de séjour est refusé ou non renouvelé, vérifiez d’abord les motifs indiqués dans la décision : absence de résidence habituelle, obligation de quitter le territoire, faux ou délits graves, etc. [4]  
+Vous avez la possibilité de faire valoir vos observations devant la commission du titre de séjour, qui est obligatoire dans le cadre d’un refus ou d’un retrait. [2][3]  
+En cas de refus pour non‑respect des principes de la République, vous devez démontrer votre intégration et votre résidence habituelle pour contester la décision. [2][4]  
+Si vous ne trouvez pas d’information ou si vous avez besoin d’assistance, contactez la préfecture ou la commission du titre de séjour pour obtenir un accompagnement. [2][3]",F35792;F38329;F38329;F35799;F2689,0.0,2063,4.92
+1,Q14,2,"Les documents ne précisent pas les démarches à entreprendre après un refus ou un non‑renouvellement du titre de séjour.  
+Vous pouvez vous adresser à la préfecture de votre lieu de résidence pour connaître les possibilités de recours ou de réexamen.  
+En cas de doute, le service préfectoral est l’organisme compétent pour vous orienter.",F35792;F38329;F38329;F35799;F2689,0.0,1696,2.49
+1,Q14,3,"Les documents ne précisent pas les démarches à entreprendre après un refus ou un non‑renouvellement du titre de séjour.  
+Vous pouvez vous adresser à la préfecture de votre lieu de résidence pour connaître les possibilités de recours ou de réexamen.  
+En cas de doute, le service préfectoral est l’organisme compétent pour vous orienter.",F35792;F38329;F38329;F35799;F2689,0.0,1696,2.88
+1,Q15,1,"Une OQTF (obligation de quitter le territoire français) est une décision administrative qui vous oblige à quitter la France [5].  
+Si vous recevez une OQTF, vous disposez d’un délai d’un mois à compter de la notification pour partir volontairement [5].  
+En situation irrégulière, vous pouvez demander l’aide au retour et à la réinsertion de l’Ofii afin de retourner dans votre pays d’origine [1][2].  
+Si vous ne quittez pas dans les 30 jours, le préfet peut prononcer une interdiction de retour sur le territoire français (IRTF) [3].  
+En cas de doute ou pour contester la décision, il est conseillé de contacter la préfecture ou un avocat spécialisé.",F33974;F33974;F2782;F15763;F13517,1.0,1410,0.93
+1,Q15,2,"L’OQTF (obligation de quitter le territoire français) est une décision administrative qui vous oblige à quitter la France [5].  
+Si vous êtes en situation irrégulière, vous pouvez demander l’aide au retour et à la réinsertion de l’Ofii, sous certaines conditions [1].  
+Vous disposez d’un délai de 30 jours pour partir ; si vous ne quittez pas dans ce délai, le préfet peut prononcer une interdiction de retour sur le territoire français (IRTF) [3].  
+Vous avez un mois à compter de la notification pour quitter volontairement la France, et vous pouvez demander un récépissé de demande de titre de séjour si vous faites une demande [4].  
+Pour un citoyen européen, l’OQTF n’est possible que pour absence de droit au séjour, abus de droit ou menace grave, et elle peut être assortie d’une interdiction de circulation de 3 ans [5].",F33974;F33974;F2782;F15763;F13517,0.0,1591,1.21
+1,Q15,3,"L’OQTF (obligation de quitter le territoire français) est une décision administrative qui vous contraint à quitter la France [5]. Elle peut être prononcée si vous n’avez pas de droit au séjour, abusez de votre droit ou représentez une menace à l’ordre public [5]. Vous disposez d’un délai d’un mois à compter de la notification pour partir volontairement [5]. Si vous ne quittez pas dans les 30 jours, le préfet peut vous prononcer une interdiction de retour sur le territoire français (IRTF) [3]. Vous pouvez également solliciter l’aide au retour et à la réinsertion de l’Ofii pour faciliter votre retour dans votre pays d’origine [1].",F33974;F33974;F2782;F15763;F13517,0.0,1516,3.98
+1,Q16,1,"Je ne dispose pas d’une information précise dans les documents fournis concernant le voyage avec un titre de séjour étudiant.  
+Pour savoir si vous pouvez sortir de France et revenir avec votre titre de séjour étudiant, il faut vous adresser à la préfecture ou au service des étrangers de votre département.  
+Ils pourront vous indiquer les démarches à suivre (demande de titre d’identité et de voyage, conditions de validité, etc.).  
+En cas de doute, vous pouvez également consulter le site officiel du ministère de l’Intérieur.  
+N’hésitez pas à prendre rendez‑vous rapidement pour éviter tout problème lors de votre voyage.",F2689;F15401;F1453;F35796;F2231,0.0,1182,2.67
+1,Q16,2,"Je ne trouve pas d’information précise dans les documents fournis concernant la possibilité de voyager hors de France avec un titre de séjour étudiant.  
+Je vous conseille de vous adresser à la préfecture ou à la direction des étrangers de votre département pour obtenir la réponse la plus fiable.",F2689;F15401;F1453;F35796;F2231,0.0,1128,0.89
+1,Q16,3,"Je ne dispose pas d’une information précise dans les documents fournis concernant le voyage avec un titre de séjour étudiant.  
+Pour savoir si vous pouvez sortir de France et revenir avec votre titre de séjour étudiant, il faut vous adresser à la préfecture ou au service des étrangers de votre département.  
+Ils pourront vous indiquer les démarches à suivre (demande de titre d’identité et de voyage, conditions de validité, etc.).  
+En cas de doute, vous pouvez également consulter le site officiel du ministère de l’Intérieur.  
+N’hésitez pas à prendre rendez‑vous rapidement pour éviter tout problème lors de votre voyage.",F2689;F15401;F1453;F35796;F2231,0.0,1182,2.7
+1,Q17,1,"Vous avez réussi le concours ; vous devez alors demander un titre de séjour « étudiant » (VLS‑TS étudiant).  
+Pour cela, rendez‑vous à la préfecture ou sous‑préfecture de votre domicile ; le site de la préfecture vous indiquera si la démarche peut se faire en ligne, par courrier ou en personne après prise de rendez‑vous.  
+Apportez votre attestation d’inscription (ou de pré‑inscription) à l’établissement d’enseignement supérieur, ainsi que la preuve de ressources d’au moins 891,8 € par mois (sauf si votre concours a été signé dans le cadre d’une convention avec l’État).  
+Vous devrez remplir le formulaire de demande de titre de séjour et fournir les pièces justificatives demandées (passeport, photo, justificatif de ressources, attestation d’inscription).  
+Une fois votre dossier accepté, la préfecture vous délivrera votre carte de séjour « étudiant » ; vous pourrez la récupérer sur place ou vous serez informé de son envoi. [1]",F2231;F35032;F17164;F35032;F17164,0.0,1519,0.92
+1,Q17,2,"Vous devez demander un visa de long séjour « étudiant » (VLS‑TS) auprès du consulat français, en présentant votre attestation d’admission et, sauf convention d’État, un justificatif de ressources d’au moins 891,8 € par mois [1].  
+Le VLS‑TS vous permet d’entrer en France et de demander votre première carte de séjour à la préfecture dès votre arrivée [1].  
+Si votre concours a été validé dans un établissement ayant signé une convention avec l’État, vous n’avez pas à fournir de justificatif de ressources [1].  
+Préparez les pièces demandées (attestation d’inscription, justificatifs de ressources ou de convention) et prenez rendez‑vous au consulat [1].  
+En cas de doute, consultez le site de la préfecture de votre lieu de résidence pour connaître les modalités exactes [1].",F2231;F35032;F17164;F35032;F17164,0.0,1600,5.01
+1,Q17,3,"Vous devez demander un visa long séjour valant titre de séjour « étudiant » (VLS‑TS) auprès de la préfecture ou de la sous‑préfecture de votre domicile.  
+Pour cela, présentez votre attestation d’inscription (ou préinscription) dans un établissement d’enseignement supérieur ou un organisme de formation professionnelle supérieure, ainsi que les justificatifs de ressources d’au moins 891,8 € par mois, sauf si votre concours a été signé dans le cadre d’une convention avec l’État [1].  
+Vous devrez également fournir votre passeport, votre photo d’identité, le formulaire de demande et le paiement des frais de dossier.  
+Une fois le VLS‑TS délivré, il vous servira de titre de séjour valable jusqu’à la fin de votre première année d’études [1].",F2231;F35032;F17164;F35032;F17164,0.0,1382,2.73
+1,Q18,1,"Vous êtes en possession d’un visa de court séjour « étudiant‑concours ».  
+Si vous échouez à l’épreuve d’admission, le visa ne vous autorise plus à rester en France ; vous devez quitter le pays.  
+Le document [1] précise que « en cas d’échec au concours ou à l’entretien, vous devrez quitter la France ».  
+Vous ne pouvez pas prolonger votre séjour sur ce visa.  
+Si vous souhaitez rester, il faut envisager une autre procédure (ex. demande de visa long séjour) ; pour cela, contactez la préfecture.",F16189;F2675;F2231;F11892;F34112,1.0,1481,2.41
+1,Q18,2,"Vous êtes en possession d’un visa de court séjour « étudiant‑concours » ; ce visa est valable uniquement tant que le résultat du concours est connu dans le délai de 3 mois. Si vous avez échoué, le visa ne vous autorise plus à rester en France ; vous devez quitter le territoire. Vous ne pouvez pas demander un titre de séjour étudiant à ce moment ; le recours n’est possible que si votre demande d’asile est rejetée, ce qui n’est pas votre cas [1]. En cas de doute, contactez la préfecture de votre lieu de résidence.",F16189;F2675;F2231;F11892;F34112,1.0,1464,1.92
+1,Q18,3,"Vous êtes en possession d’un visa de court séjour « étudiant‑concours ».  
+Si vous échouez à l’épreuve d’admission, le visa ne vous autorise plus à rester en France ; vous devez quitter le pays.  
+Le document [1] précise que « en cas d’échec au concours ou à l’entretien, vous devrez quitter la France ».  
+Vous ne pouvez pas prolonger votre séjour sur ce visa.  
+Si vous souhaitez rester, il faut envisager une autre procédure (ex. demande de visa long séjour) ; pour cela, contactez la préfecture.",F16189;F2675;F2231;F11892;F34112,1.0,1481,2.54
+1,Q19,1,"Si votre visa a été refusé, la décision doit être motivée : le refus est écrit et précise les motifs, ou il est implicite si aucune réponse n’est donnée après deux mois [2]. Vous avez alors la possibilité de faire un recours administratif (Rapo) : écrivez au sous‑directeur des visas de la direction générale des étrangers en France dans les 30 jours suivant la notification du refus [4]. Le sous‑directeur peut soit rejeter votre recours, soit ordonner la délivrance du visa [4]. Si votre recours est rejeté, vous pouvez envisager de soumettre une nouvelle demande en corrigeant les points soulevés [2]. En cas de doute, consultez le consulat ou la préfecture pour plus de précisions.",F2214;F16146;F11891;F16146;F16146,0.0,1862,2.97
+1,Q19,2,"Si votre visa a été refusé, vous pouvez contester la décision en déposant un **Rapo** (recours administratif préalable obligatoire) auprès du sous‑directeur des visas de la direction générale des étrangers en France [4].  
+Le recours doit être formulé dans un délai de 30 jours à compter de la notification du refus [4].  
+Le sous‑directeur peut soit rejeter votre recours, soit ordonner la délivrance du visa de court séjour [4].  
+Vous pouvez également vérifier les motifs du refus (manque de justificatifs, documents douteux, etc.) afin de corriger votre dossier avant de soumettre un nouveau dossier [2].  
+En cas de rejet du Rapo, vous pouvez envisager de refaire une demande en tenant compte des points soulevés.",F2214;F16146;F11891;F16146;F16146,0.0,1872,0.92
+1,Q19,3,"Si votre visa de court séjour a été refusé, vous pouvez contester la décision en déposant un **Rapo** (recours administratif préalable) auprès du sous‑directeur des visas de la direction générale des étrangers en France (ministère de l'Intérieur) [4]. Le Rapo doit être formulé dans un délai de 30 jours à compter de la notification du refus [4]. Le sous‑directeur peut soit rejeter votre recours, soit ordonner la délivrance du visa demandé [4]. Si vous ne recevez pas de réponse dans un délai de 2 mois, la décision est considérée comme refusée implicitement [2]. Vous pouvez également, après avoir corrigé les motifs de refus, soumettre une nouvelle demande de visa [2].",F2214;F16146;F11891;F16146;F16146,0.0,1860,0.82
+1,Q20,1,Vous pouvez travailler jusqu’à **964 heures par an** (soit 60 % de la durée annuelle légale du travail) avec un titre de séjour étudiant [1][2][3].,F13519;F2713;F35796;F31136;F35796,0.0,1198,0.49
+1,Q20,2,"Avec un titre de séjour étudiant, vous pouvez travailler jusqu’à **964 heures par an**, soit **60 % de la durée annuelle légale du travail** [1][2][3][5].  
+Cette limite s’applique aussi bien aux étudiants européens qu’aux étudiants non‑européens.  
+Au-delà de ce plafond, vous ne seriez plus considéré comme étudiant et votre statut changerait.  
+L’employeur n’a pas besoin de demander une autorisation de travail tant que vous respectez ce plafond.  
+Si vous êtes dans un programme de mobilité, la même règle s’applique.",F13519;F2713;F35796;F31136;F35796,1.0,1403,0.94
+1,Q20,3,"Vous pouvez travailler jusqu’à **964 heures par an**, soit 60 % de la durée légale annuelle de travail.  
+Cette limite s’applique aux étudiants européens [1], aux étudiants non‑européens [2] et aux titulaires d’une carte de séjour « programme de mobilité » [3].",F13519;F2713;F35796;F31136;F35796,0.0,1235,2.25
+1,Q21,1,"Oui, travailler 1196 heures dépasse la limite autorisée de 964 heures par an pour un étudiant étranger non‑européen [1]. Cette dépassement peut entraîner le retrait de votre titre de séjour et le refus de son renouvellement. Vous devez donc vérifier si vous avez déjà reçu une décision de la préfecture ou envisager de régulariser votre situation. Si vous n’avez pas encore reçu de notification, contactez la préfecture de votre département pour connaître les démarches à suivre. En cas de doute, il est conseillé de consulter directement la préfecture ou le service d’immigration de votre établissement.",F2713;F2231;F13519;F2231;F2231,1.0,1769,0.87
+1,Q21,2,"Vous avez dépassé la limite autorisée de 964 heures par an pour un étudiant étranger non‑européen [1].  
+Cette surcote peut entraîner le retrait de votre titre de séjour et le refus de son renouvellement.  
+Il est donc conseillé de régulariser votre situation avant de demander le renouvellement.  
+Vous pouvez contacter la préfecture de votre département pour connaître les démarches à suivre.  
+En cas de doute, l’office de la préfecture est l’organisme compétent à consulter.",F2713;F2231;F13519;F2231;F2231,1.0,1746,0.67
+1,Q21,3,"Vous avez dépassé la limite autorisée de 964 heures par an : 1196 heures sont supérieures à ce plafond. Selon la fiche F2713, dépasser ce quota peut entraîner le retrait et le refus de renouvellement de votre titre de séjour étudiant [1]. Il est donc probable que votre demande de renouvellement soit compromise. Vous devriez contacter la préfecture de votre département pour expliquer la situation et vérifier s’il existe une procédure de régularisation. Si vous ne trouvez pas de solution, l’organisme compétent reste la préfecture.",F2713;F2231;F13519;F2231;F2231,1.0,1759,2.22
+1,Q22,1,"Vous avez dépassé le plafond de 964 heures par an, ce qui constitue une violation des règles de travail étudiant [4].  
+En outre, votre employeur n’a pas demandé d’autorisation de travail, ce qui est contraire aux exigences pour un CDI [5].  
+Dans ces conditions, votre titre étudiant peut être retiré et le renouvellement refusé [4].  
+Si le renouvellement est refusé, vous recevrez une obligation de quitter la France (OQTF) [5].  
+Il est conseillé de contacter la préfecture pour vérifier votre situation exacte.",F13519;F2728;F2713;F2713;F2733,1.0,1981,2.27
+1,Q22,2,"Vous ne pourrez pas renouveler votre titre étudiant.  
+En effet, un étudiant non‑européen peut travailler 964 heures par an sans autorisation de travail ; dépasser ce plafond entraîne le retrait et le refus de renouvellement du titre [4].  
+De plus, l’absence d’une autorisation de travail (ou d’une déclaration nominative de l’employeur) constitue une violation des conditions d’emploi, ce qui peut également faire refuser le renouvellement [3].",F13519;F2728;F2713;F2713;F2733,1.0,1991,0.93
+1,Q22,3,"Vous ne pourrez pas renouveler votre titre étudiant : selon la fiche F2713, dépasser les 964 heures annuelles sans autorisation de travail entraîne le retrait et le refus de renouvellement du titre de séjour étudiant [4]. De plus, votre employeur n’ayant pas demandé d’autorisation de travail pour votre CDI, vous avez violé les règles d’emploi des étudiants étrangers [4].",F13519;F2728;F2713;F2713;F2733,1.0,2069,2.46
+1,Q23,1,"Pour demander une autorisation de travail, l’employeur (ou son mandataire) doit se rendre sur le téléservice dédié et saisir la demande en ligne ; la confirmation de dépôt est téléchargeable et envoyée par courriel, mais elle ne permet pas encore de travailler [1].  
+Cette démarche est possible tant que le salarié étranger est en France ou à l’étranger ; si l’étranger se trouve en France sans titre de séjour, il faut alors faire une demande d’admission exceptionnelle au séjour [1].  
+Le formulaire en ligne est transmis à l’administration compétente, soit le préfet du département où l’employeur a son siège social ou sa résidence, soit, en cas de détachement ou d’emploi itinérant, le préfet du département correspondant au lieu d’établissement ou de premier lieu d’emploi [5].  
+Une fois l’autorisation obtenue, l’employeur doit l’envoyer à l’étranger afin que le salarié puisse demander son visa de long séjour auprès du consulat de France [3].  
+En résumé, la procédure consiste à remplir la demande en ligne, obtenir la confirmation, la transmettre à l’étranger, puis à l’administration préfectorale compétente selon le lieu d’établissement de l’employeur.",F2728;F3100;F2728;F2728;F2728,0.0,1555,1.03
+1,Q23,2,"Pour demander une autorisation de travail, l’employeur (ou son mandataire) doit se rendre sur le téléservice dédié ; la saisie en ligne est obligatoire et, une fois validée, une confirmation de dépôt est téléchargeable et envoyée par courriel [1]. Cette démarche ne peut pas être effectuée si l’étranger se trouve en France sans titre de séjour ; dans ce cas, il faut alors faire une demande d’admission exceptionnelle au séjour [1]. La demande est adressée au préfet du département où l’employeur a son siège social ou sa résidence ; si l’employeur est une entreprise étrangère, la demande est transmise au préfet du département où se trouve le cocontractant ou le premier lieu d’emploi [5]. Selon le motif (détachement, emploi itinérant, apprentissage, etc.), la demande peut être faite par l’employeur lui‑même ou par un mandataire désigné [4]. Une fois l’autorisation obtenue, l’employeur doit l’envoyer à l’étranger pour que le salarié puisse demander son visa de long séjour [3].",F2728;F3100;F2728;F2728;F2728,0.0,1483,0.88
+1,Q23,3,"Pour demander une autorisation de travail, l’employeur (ou son mandataire) doit remplir le formulaire en ligne via le téléservice dédié ; la saisie validée permet de télécharger une confirmation de dépôt, qui ne donne pas le droit de travailler [1].  
+Les pièces justificatives requises (contrat, justificatif de domicile, etc.) doivent être jointes à la demande en ligne [1].  
+Une fois validée, la demande est transmise à la préfecture du département où l’employeur a son siège social ou sa résidence, ou, en cas de détachement ou d’emploi itinérant, à la préfecture du département correspondant au lieu d’établissement ou de premier lieu d’emploi [5].  
+Si l’étranger est déjà en France sans titre de séjour, la démarche en ligne n’est pas possible ; il faut alors déposer une demande d’admission exceptionnelle au séjour [1].  
+En résumé, l’employeur remplit le téléservice, joint les documents, reçoit une confirmation, et la préfecture compétente traite la demande [1][5].",F2728;F3100;F2728;F2728;F2728,0.0,2060,7.18
+1,Q24,1,"Oui, un étudiant étranger peut créer une entreprise en France : il peut demander la **Carte de séjour – Recherche d’emploi / création d’entreprise** avant l’échéance de son titre de séjour étudiant [1][3]. Cette carte lui permet de chercher un emploi ou d’élaborer un projet de création d’entreprise. La demande doit être déposée dans les 2 mois précédant la fin de validité de la carte de séjour étudiant [1][3]. Vous devrez fournir les pièces justificatives de votre projet et, si nécessaire, un avis d’autorisation de travail de l’employeur ou de la préfecture. Pour plus de détails, consultez la préfecture ou le service d’immigration de votre région.",F2229;F17319;F2229;F2231;F16922,0.0,1608,0.74
+1,Q24,2,"Oui, vous pouvez créer une entreprise en France : vous devez simplement demander une **carte de séjour – Recherche d’emploi / Création d’entreprise** avant l’expiration de votre carte de séjour étudiant [1]. Cette carte vous permet de lancer votre projet entrepreneurial tout en restant en France. Vous devez déposer votre demande de changement de statut dans les 2 mois précédant la fin de validité de votre carte de séjour étudiant [1]. Si vous avez déjà signé un contrat de travail ou une promesse d’embauche, vous pouvez également opter pour une carte de séjour salarié ou travailleur temporaire [1]. En résumé, la création d’entreprise est possible, mais elle requiert un changement de statut officiel.",F2229;F17319;F2229;F2231;F16922,0.0,1709,0.76
+1,Q24,3,"Oui, vous pouvez créer une entreprise en France : vous devez simplement demander une **carte de séjour – Recherche d’emploi / Création d’entreprise** avant l’échéance de votre carte de séjour étudiant [1]. Cette carte vous permet de chercher un emploi ou d’élaborer un projet de création d’entreprise [1]. Si vous êtes diplômé d’un établissement français (licence, master ou équivalent), vous pouvez également opter pour un VLS‑TS ou une carte de séjour recherche d’emploi/création d’entreprise [2]. Assurez‑vous de déposer votre demande dans les 2 mois précédant la fin de validité de votre titre étudiant.",F2229;F17319;F2229;F2231;F16922,0.0,1793,3.31
+1,Q25,1,"Pour travailler en France après vos études, vous devez demander un titre de séjour adapté à votre situation : les règles varient selon le diplôme que vous avez obtenu [1].  
+Si vous êtes originaire de Maurice, l’obtention d’un titre de séjour n’est pas opposée pour un diplôme de licence ou de Bac + 2 [2][3].  
+En outre, si votre pays a conclu un accord de flux migratoires ou de migrations professionnelles avec la France, vous pouvez bénéficier de la liste des métiers en tension prévue par cet accord [4][5].  
+Ces dispositions vous permettent de rester en France et d’exercer un emploi dans les secteurs où la demande est forte.  
+Pour plus de précisions sur votre situation particulière, consultez la préfecture ou le service d’immigration de votre région.",F2229;F2229;F2229;F2229;F2229,0.0,904,0.97
+1,Q25,2,"Vous pouvez prétendre à différents titres de séjour après vos études supérieures [1].  
+Les règles varient selon le diplôme obtenu [1].  
+Si vous êtes originaire de Maurice, aucune opposition ne s’applique pour une licence ou un Bac+2 [2][3].  
+De plus, si votre pays a conclu un accord de flux migratoires ou de migrations professionnelles avec la France, vous pouvez bénéficier de la liste des métiers en tension prévue par cet accord [4][5].  
+Pour connaître le titre de séjour exact et les démarches, consultez la préfecture ou le site officiel.",F2229;F2229;F2229;F2229;F2229,0.0,974,0.91
+1,Q25,3,"Vous pouvez prétendre à différents titres de séjour après vos études supérieures [1].  
+Si vous êtes originaire de Maurice, votre titre de séjour ne sera pas opposé, que vous ayez un Bac+2 ou une Licence [2][3].  
+Vous pourrez occuper les emplois prévus par votre diplôme, et si votre pays a conclu un accord avec la France, vous pourrez bénéficier de la liste des métiers en tension [4][5].  
+Pour connaître le titre exact à demander, consultez la préfecture ou le site officiel.",F2229;F2229;F2229;F2229;F2229,0.0,982,3.39
+1,Q26,1,"Oui, un étudiant étranger peut bénéficier d’une aide au logement (APL, ALS ou ALF) [2].  
+Pour y prétendre, il faut : être titulaire d’un titre de séjour valide, louer un logement décent, ne pas être lié par un lien de parenté avec le propriétaire et avoir de faibles ressources [2].  
+Depuis le 1 juillet 2026, les étudiants hors UE/EEE/Suisse ne peuvent obtenir l’aide que s’ils : reçoivent une bourse sur critères sociaux, exercent une activité professionnelle ou sont engagés dans un contrat d’apprentissage ou de professionnalisation [2].  
+Si vos parents perçoivent des allocations familiales, demander l’aide au logement les retire de votre charge, ce qui peut réduire ou supprimer leurs allocations [4].  
+Vous devez faire votre demande en ligne dès votre installation et chaque colocataire doit soumettre une demande séparée [2].",F1563;F1563;F32456;F1563;F380,1.0,1280,3.52
+1,Q26,2,"Oui, un étudiant étranger peut bénéficier d’une aide au logement (APL, ALS ou ALF) [2].  
+Pour y prétendre, il faut : être titulaire d’un titre de séjour valide, louer un logement décent, ne pas être lié par un lien de parenté avec le propriétaire et avoir de faibles ressources [2].  
+Depuis le 1 juillet 2026, les étudiants hors UE/EEE/Suisse ne peuvent obtenir l’aide que s’ils : reçoivent une bourse sur critères sociaux, exercent une activité professionnelle ou sont engagés dans un contrat d’apprentissage ou de professionnalisation [2].  
+Si vos parents perçoivent des allocations familiales, demander l’aide au logement les retire de votre charge, ce qui peut réduire ou supprimer leurs allocations [4].  
+Vous devez faire votre demande en ligne dès votre installation et chaque colocataire doit soumettre une demande séparée [2].",F1563;F1563;F32456;F1563;F380,1.0,1280,4.43
+1,Q26,3,"Oui, un étudiant étranger peut bénéficier d’une aide au logement (APL, ALS ou ALF) [2].  
+Pour y prétendre, il faut : être titulaire d’un titre de séjour valide, louer un logement décent, ne pas être lié par un lien de parenté avec le propriétaire et avoir de faibles ressources [2].  
+Depuis le 1 juillet 2026, les étudiants hors UE/EEE/Suisse ne peuvent obtenir l’aide que s’ils : reçoivent une bourse sur critères sociaux, exercent une activité professionnelle ou sont engagés dans un contrat d’apprentissage ou de professionnalisation [2].  
+Si vos parents perçoivent des allocations familiales, demander l’aide au logement les retire de votre charge, ce qui peut réduire ou supprimer leurs allocations [4].  
+Vous devez faire votre demande en ligne dès votre installation et chaque colocataire doit soumettre une demande séparée [2].",F1563;F1563;F32456;F1563;F380,1.0,1280,3.69
+1,Q27,1,"Oui, vous pouvez demander une aide au logement en colocation.  
+Chaque colocataire doit faire sa propre demande à son nom ; l’aide est calculée sur la part de loyer que vous payez.  
+La demande se fait en ligne et il est conseillé de la soumettre dès votre installation.  
+Le premier versement de l’aide intervient généralement deux mois après la demande. [1]",F1563;F38630;F1563;F1563;F1563,1.0,1470,0.73
+1,Q27,2,"Oui, vous pouvez demander une aide au logement en colocation.  
+Chaque colocataire doit faire sa propre demande à son nom.  
+Le calcul de l’aide prend en compte la part de loyer que vous payez.  
+Ainsi, chacun peut bénéficier d’une APL, ALS ou ALF, sous réserve des conditions générales. [1]",F1563;F38630;F1563;F1563;F1563,1.0,1414,2.24
+1,Q27,3,"Oui, vous pouvez demander une aide au logement en colocation.  
+Chaque colocataire doit faire sa propre demande à son nom.  
+Le calcul de l’aide prend en compte la part de loyer que vous payez.  
+Ainsi, chacun peut bénéficier d’une APL, ALS ou ALF, sous réserve des conditions générales. [1]",F1563;F38630;F1563;F1563;F1563,1.0,1414,2.53
+1,Q28,1,"Vous devez faire votre demande d’aide au logement dès votre installation dans le logement, idéalement avant ou au moment de la signature du bail [1].  
+La demande doit être déposée en ligne via le service dédié.  
+Si vous faites la demande en février, votre droit est ouvert en mars et le premier versement intervient début avril [4].  
+Le délai de traitement est d’environ deux mois, après quoi l’aide est versée.  
+En cas de doute, consultez le simulateur en ligne ou contactez la CAF pour vérifier votre éligibilité [1].",F1563;F31912;F1563;F1563;F38630,1.0,1459,2.13
+1,Q28,2,"Vous devez faire votre demande d’aide au logement dès votre installation dans le logement : il est recommandé de le faire le plus tôt possible [1].  
+En pratique, si vous déposez votre dossier en février, votre droit est ouvert en mars et le premier paiement intervient début avril [4].  
+Il faut donc ne pas attendre le début de l’année universitaire ; plus tôt vous demandez, plus vite vous recevrez l’aide.  
+Assurez‑vous que votre situation remplit les conditions (titre de séjour valide, logement décent, faibles ressources, etc.) avant de soumettre le dossier [1].  
+En cas de doute, consultez la CAF ou la préfecture pour confirmer les délais et les conditions spécifiques à votre situation.",F1563;F31912;F1563;F1563;F38630,1.0,1495,3.04
+1,Q28,3,"Vous devez faire votre demande d’aide au logement dès votre installation dans le logement : il est recommandé de le faire le plus tôt possible [1].  
+En pratique, si vous déposez votre dossier en février, votre droit est ouvert en mars et le premier paiement intervient début avril [4].  
+Il faut donc ne pas attendre le début de l’année universitaire ; plus tôt vous demandez, plus vite vous recevrez l’aide.  
+Assurez‑vous que votre situation remplit les conditions (titre de séjour valide, logement décent, faibles ressources, etc.) avant de soumettre le dossier [1].  
+En cas de doute, consultez la CAF ou la préfecture pour confirmer les délais et les conditions spécifiques à votre situation.",F1563;F31912;F1563;F1563;F38630,1.0,1495,4.51
+1,Q29,1,"Oui, si vos parents perçoivent des allocations familiales pour vous, demander une aide au logement vous retire de leur charge au sens des prestations familiales. Cela peut entraîner une diminution, voire une suppression, de leurs allocations. Vous devez donc choisir entre bénéficier de l’aide au logement ou rester à la charge de vos parents. Cette règle est indiquée dans la fiche F1563 [1]. Si vous avez besoin de précisions supplémentaires, contactez la préfecture ou la CAF.",F1563;F1563;F12216;F38630;F2269,1.0,1425,2.33
+1,Q29,2,"Oui, si vos parents perçoivent des allocations familiales pour vous, demander une aide au logement vous retire de leur charge au sens des prestations familiales. Cela peut entraîner une diminution, voire une suppression, de leurs allocations. Vous devez donc choisir entre bénéficier de l’aide au logement ou rester à la charge de vos parents. Cette règle est indiquée dans la fiche F1563 [1]. Si vous avez besoin de précisions supplémentaires, contactez la préfecture ou la CAF.",F1563;F1563;F12216;F38630;F2269,1.0,1425,2.55
+1,Q29,3,"Oui, si vos parents perçoivent des allocations familiales pour vous, demander une aide au logement vous retire de leur charge fiscale. En conséquence, leurs prestations peuvent diminuer voire être supprimées. Vous devez donc choisir entre rester à la charge de vos parents ou bénéficier de l’aide au logement. Cette règle est explicitement mentionnée dans la fiche F1563 [1]. Si vous avez besoin de précisions supplémentaires, contactez la CAF ou la préfecture.",F1563;F1563;F12216;F38630;F2269,1.0,1417,2.11
+1,Q30,1,"Visale est une garantie de caution fournie par Action Logement qui couvre les impayés de loyer et les dégradations locatives. [1] Elle permet au locataire de louer sans dépôt de garantie ou de réduire le montant du dépôt. [1] Pour l’obtenir, le futur locataire doit créer un compte personnel sur le site Visale.fr et fournir les justificatifs requis. [2] Action Logement vérifie l’éligibilité, délivre un visa en quelques jours ouvrés, que le locataire imprime et remet au bailleur. [2] Le bailleur doit ensuite créer son espace, saisir le numéro du visa et valider l’acte de cautionnement avant de signer le bail. [2]",F33453;F33453;F33453;F33453;F33453,0.0,1506,3.25
+1,Q30,2,"Visale est une garantie de caution fournie par Action Logement qui couvre les impayés de loyer et les dégradations du logement [1].  
+Pour l’obtenir, le futur locataire doit créer un compte personnel sur le site Visale.fr et fournir les justificatifs demandés [2].  
+Action Logement vérifie l’éligibilité et, si elle est acceptée, délivre un visa en quelques jours ouvrés [2].  
+Le locataire imprime ce visa et le remet au bailleur, qui doit alors créer son propre compte sur Visale.fr, saisir le numéro du visa et les détails du logement [4].  
+Une proposition d’acte de cautionnement est alors générée, validée par le propriétaire, et le bail peut être signé avec la garantie Visale [4].",F33453;F33453;F33453;F33453;F33453,0.0,1359,6.68
+1,Q30,3,"Visale est une garantie de caution proposée par Action Logement pour protéger les locataires contre les impayés et les dégradations.  
+Pour l’obtenir, le futur locataire doit créer un espace personnel sur le site Visale.fr et fournir plusieurs justificatifs (et, si travailleur indépendant, des documents spécifiques) [2].  
+Action Logement vérifie l’éligibilité et, si acceptée, délivre un visa en quelques jours ouvrés [2].  
+Le locataire imprime et remet ce visa au bailleur, qui doit alors créer son propre espace sur Visale.fr, saisir le numéro du visa, le nom du locataire et les caractéristiques du logement [2].  
+Une proposition d’acte de cautionnement est alors générée et validée par le propriétaire, permettant de signer le bail avec la garantie Visale [2].",F33453;F33453;F33453;F33453;F33453,0.0,1337,0.79
+1,Q31,1,"Je ne sais pas. Pour connaître la définition d’un garant et les démarches pour en trouver un, contactez la préfecture, la CAF ou le Crous.",F17146;F15763;F15763;F15763;F33974,0.0,845,0.62
+1,Q31,2,"Je ne dispose pas d’information sur un garant dans les documents fournis.  
+Pour en savoir plus, vous pouvez contacter votre préfecture, la CAF ou le Crous.",F17146;F15763;F15763;F15763;F33974,0.0,874,1.95
+1,Q31,3,"Je ne dispose pas d’information sur un garant dans les documents fournis.  
+Pour en savoir plus, vous pouvez contacter votre préfecture, la CAF ou le Crous.",F17146;F15763;F15763;F15763;F33974,0.0,874,3.2
+1,Q32,1,"Je ne dispose pas d’informations sur les logements privés dans les documents fournis.  
+Pour le logement CROUS, il s’agit de résidences universitaires proposant des chambres ou studios meublés de 9 à 20 m², avec des équipements communs (cuisine, douche, WC) et un loyer compris entre 200 € et 500 € par mois [1].  
+Les logements CROUS sont attribués aux étudiants selon leurs revenus, la composition familiale, l’éloignement géographique et les résultats universitaires [2].  
+Ils permettent de recevoir l’allocation logement sociale (ALS) et, dans certains cas, l’aide au logement (APL) [1].  
+Pour connaître les différences avec les logements privés, je vous conseille de contacter le CROUS de votre région ou la CAF pour des précisions sur les aides et conditions de location privées.",F31912;F31912;F31912;F2326;F31912,0.0,1420,1.03
+1,Q32,2,"Je ne dispose pas d’informations sur les logements privés dans les documents fournis.  
+Les logements CROUS sont destinés aux étudiants et attribués selon des critères de revenus, de composition familiale, d’éloignement géographique et de résultats universitaires [2].  
+Ils proposent des chambres ou studios meublés (9 à 20 m²) à prix modérés (200 €–500 €) et permettent de recevoir l’allocation logement sociale (ALS) ou l’aide au logement (APL) [1].  
+Pour connaître les différences avec le logement privé, je vous conseille de contacter le CROUS de votre région ou la CAF.",F31912;F31912;F31912;F2326;F31912,0.0,1462,1.13
+1,Q32,3,"Les logements du CROUS sont des résidences universitaires proposant des chambres ou studios meublés de 9 à 20 m², avec des équipements communs (cuisine, douche, WC) et un loyer compris entre 200 € et 500 € par mois [1]. Ils sont attribués aux étudiants selon leurs revenus, la composition familiale, l’éloignement géographique et les résultats universitaires [2]. Les logements privés ne sont pas décrits dans les documents fournis, donc je ne peux pas détailler leurs caractéristiques. Pour connaître les différences précises avec un logement privé, je vous conseille de contacter le CROUS de votre région ou un organisme spécialisé dans le logement étudiant [2].",F31912;F31912;F31912;F2326;F31912,0.0,1339,0.92
+1,Q33,1,"Si vous êtes apprenti, vous pouvez bénéficier de la complémentaire santé solidaire (C2S) qui couvre les frais non remboursés par l’Assurance Maladie [2].  
+Si vous êtes étudiant étranger, vous devez vous inscrire sur le site dédié à l’accueil des étudiants pour obtenir la prise en charge de vos frais de santé à votre arrivée en France [4].  
+En dehors de ces cas, la prise en charge dépend de votre statut et de votre contrat d’assurance.  
+Je ne dispose pas d’informations supplémentaires sur votre situation précise.  
+Pour une réponse définitive, contactez votre employeur (si apprenti) ou la préfecture/CAF (si étudiant).",F527;F38630;F2169;F12859;F19846,0.0,1136,4.25
+1,Q33,2,"Si vous êtes apprenti, vous pouvez bénéficier de la complémentaire santé solidaire (C2S) qui couvre les frais non remboursés par l’Assurance Maladie [2].  
+Si vous êtes étudiant étranger, vous devez vous inscrire sur le site dédié à l’accueil des étudiants pour obtenir la prise en charge de vos frais de santé à votre arrivée en France [4].  
+En dehors de ces cas, la prise en charge dépend de votre statut et de votre contrat d’assurance.  
+Je ne dispose pas d’informations supplémentaires sur votre situation précise.  
+Pour une réponse définitive, contactez votre employeur (si apprenti) ou la préfecture/CAF (si étudiant).",F527;F38630;F2169;F12859;F19846,0.0,1136,2.74
+1,Q33,3,"Si vous êtes apprenti, vous pouvez bénéficier de la complémentaire santé solidaire (C2S) qui couvre les frais non remboursés par l’Assurance Maladie [2].  
+Si vous êtes étudiant étranger, vous devez vous inscrire sur le site dédié à l’accueil des étudiants pour obtenir la prise en charge de vos frais de santé à votre arrivée en France [4].  
+En dehors de ces cas, la prise en charge dépend de votre statut et de votre contrat d’assurance.  
+Je ne dispose pas d’informations supplémentaires sur votre situation précise.  
+Pour une réponse définitive, contactez votre employeur (si apprenti) ou la préfecture/CAF (si étudiant).",F527;F38630;F2169;F12859;F19846,0.0,1136,4.26
+1,Q34,1,"Vous devez vous inscrire auprès de la CPAM de votre lieu de résidence : présentez votre pièce d’identité, votre justificatif d’inscription à l’université et, si vous êtes ressortissant de l’EEE ou de la Suisse, votre formulaire S1 [1]. La CPAM vous attribuera alors un numéro de sécurité sociale et vous délivrera votre carte Vitale [1]. Si vous venez d’un pays de l’EEE ou de la Suisse, vous pouvez également demander une carte européenne d’assurance maladie (CEAM) auprès de votre organisme d’affiliation d’origine ; cette carte vous permet d’accéder aux soins en France [4]. En cas de doute, contactez directement votre CPAM locale pour connaître les pièces exactes à fournir.",F675;F407;F407;F675;F675,0.0,2006,8.09
+1,Q34,2,"Vous devez vous inscrire auprès de la CPAM de votre lieu de résidence : présentez votre pièce d’identité, votre justificatif d’inscription à l’université et, si vous êtes ressortissant de l’EEE ou de la Suisse, votre formulaire S1 [1]. La CPAM vous attribuera alors un numéro de sécurité sociale et vous délivrera votre carte Vitale [1]. Si vous venez d’un pays de l’EEE ou de la Suisse, vous pouvez également demander une carte européenne d’assurance maladie (CEAM) auprès de votre organisme d’affiliation d’origine ; cette carte vous permet d’accéder aux soins en France [4]. En cas de doute, contactez directement votre CPAM locale pour connaître les pièces exactes à fournir.",F675;F407;F407;F675;F675,0.0,2006,7.25
+1,Q34,3,"Pour obtenir votre numéro de sécurité sociale et votre carte Vitale, vous devez d’abord vérifier votre situation auprès de la protection sociale française : si vous êtes déjà rattaché à un organisme (CPAM, MSA, etc.) vous recevrez un numéro et une carte Vitale après votre inscription [1].  
+Si vous êtes ressortissant de l’EEE ou de la Suisse, vous êtes considéré comme étudiant en séjour temporaire ; vous devez alors être affilié au régime d’assurance maladie de votre pays d’origine et demander une carte européenne d’assurance maladie (CEAM) qui vous permet d’être couvert en France [4].  
+En l’absence de CEAM, mais si vous possédez un formulaire S1, vous devez vous inscrire sur le site etudiant‑etranger.ameli.fr pour être reconnu à la protection universelle maladie (Puma) [4].  
+Pour les étudiants non‑européens, la démarche consiste à s’inscrire auprès de la CPAM de votre lieu de résidence afin d’obtenir un numéro de sécurité sociale et la carte Vitale ; les documents ne détaillent pas les étapes précises, mais la CPAM est l’organisme compétent.  
+Si vous avez besoin d’assistance supplémentaire, contactez directement votre CPAM locale ou le service d’accueil des étudiants étrangers.",F675;F407;F407;F675;F675,1.0,2024,1.64
+1,Q35,1,"Une assurance santé est obligatoire lorsqu’elle est proposée par votre employeur sous forme d’assurance collective : l’employeur peut vous obliger à y adhérer sauf exceptions [1][5].  
+Cette obligation vise à garantir que chaque salarié bénéficie d’une couverture complémentaire pour les frais de santé non pris en charge par l’Assurance maladie : ticket modérateur, dépassements d’honoraires, dépenses non remboursées [3].  
+En adhérant à la mutuelle collective, vous bénéficiez d’un tarif souvent plus avantageux que celui d’une mutuelle individuelle, car le risque est partagé entre l’ensemble des salariés du groupe.  
+Ainsi, l’obligation vise à assurer une protection santé équitable et financièrement accessible à tous les travailleurs.  
+Si vous avez des questions sur votre situation spécifique, contactez votre employeur ou votre caisse d’assurance maladie.",F20314;F2169;F20314;F675;F20314,0.0,1433,3.4
+1,Q35,2,"Une assurance santé est obligatoire lorsqu’elle est proposée par votre employeur sous forme d’assurance collective : l’employeur peut vous obliger à y adhérer sauf exceptions [1][5].  
+Cette obligation vise à garantir que chaque salarié bénéficie d’une couverture complémentaire pour les frais de santé non pris en charge par l’Assurance maladie : ticket modérateur, dépassements d’honoraires, dépenses non remboursées [3].  
+En adhérant à la mutuelle collective, vous bénéficiez d’un tarif souvent plus avantageux que celui d’une mutuelle individuelle, car le risque est partagé entre l’ensemble des salariés du groupe.  
+Ainsi, l’obligation vise à assurer une protection santé équitable et financièrement accessible à tous les travailleurs.  
+Si vous avez des questions sur votre situation spécifique, contactez votre employeur ou votre caisse d’assurance maladie.",F20314;F2169;F20314;F675;F20314,0.0,1433,5.47
+1,Q35,3,"Une assurance santé est obligatoire lorsqu’elle est proposée par votre employeur sous forme d’assurance collective : l’employeur peut vous obliger à y adhérer sauf exceptions [1][5].  
+Cette obligation vise à garantir que chaque salarié bénéficie d’une couverture complémentaire pour les frais de santé non pris en charge par l’Assurance maladie : ticket modérateur, dépassements d’honoraires, dépenses non remboursées [3].  
+En adhérant à la mutuelle collective, vous bénéficiez d’un tarif souvent plus avantageux que celui d’une mutuelle individuelle, car le risque est partagé entre l’ensemble des salariés du groupe.  
+Ainsi, l’obligation vise à assurer une protection santé équitable et financièrement accessible à tous les travailleurs.  
+Si vous avez des questions sur votre situation spécifique, contactez votre employeur ou votre caisse d’assurance maladie.",F20314;F2169;F20314;F675;F20314,0.0,1433,3.35
+1,Q36,1,"Vous pouvez demander une bourse de lycée auprès du secrétariat de l’établissement où votre enfant est scolarisé : remplissez le formulaire, déposez‑le entre le 1er septembre et le 15 octobre 2026, et transmettez une photocopie de votre avis d’imposition 2026 ainsi qu’un RIB [2].  
+Dans un établissement public, vous pouvez accepter l’étude automatique de votre droit à bourse au moment de l’inscription de votre enfant, sans démarche supplémentaire [3].  
+Pour une bourse sur critères sociaux (BCS), il faut vous adresser à l’organisme compétent (non précisé dans les documents) [4].",F616;F616;F32928;F12214;F616,0.0,1407,1.16
+1,Q36,2,"Vous pouvez demander une bourse de lycée en remplissant le formulaire et en le déposant au secrétariat de l’établissement où votre enfant est scolarisé [2].  
+Vous avez également la possibilité d’accepter l’étude automatique de votre droit à bourse lors de l’inscription de votre enfant dans son établissement scolaire [3].",F616;F616;F32928;F12214;F616,0.0,1205,0.89
+1,Q36,3,"Vous pouvez demander une bourse de lycée en remplissant le formulaire et en le déposant au secrétariat de l’établissement où votre enfant est scolarisé [2].  
+La demande peut être faite entre le 1 septembre et le 15 octobre 2026 [2].  
+Vous avez également la possibilité d’accepter l’étude automatique de votre droit à bourse lors de l’inscription de votre enfant [3].  
+Pour une bourse sur critères sociaux (BCS) à l’enseignement supérieur, la demande se fait auprès de l’établissement d’enseignement supérieur concerné [4].  
+En cas de refus, vous disposez d’un délai de 15 jours francs pour faire un recours auprès du rectorat ou de la direction des services départementaux de l’éducation nationale [5].",F616;F616;F32928;F12214;F616,0.0,1203,0.9
+1,Q37,1,"Les documents fournis ne précisent pas si un permis de conduire étranger est valable en France.  
+Pour savoir si votre permis est reconnu, il faut vérifier auprès de la préfecture ou de la Direction Départementale des Territoires (DDT).  
+Je vous conseille de contacter la préfecture de votre lieu de résidence pour obtenir l’information exacte.",F32833;F38579;F13605;F13605;F1375,1.0,1259,0.96
+1,Q37,2,"Je ne dispose pas d’informations précises dans les documents fournis pour répondre à cette question.  
+En tant qu’étudiant étranger, il est recommandé de vérifier auprès de la préfecture de votre lieu de résidence.  
+La préfecture pourra vous indiquer si votre permis de votre pays d’origine est reconnu en France ou s’il faut le convertir.  
+Vous pouvez également consulter le service d’immigration ou le bureau des étrangers de votre université.  
+Pour toute démarche administrative, contactez directement la préfecture.",F32833;F38579;F13605;F13605;F1375,1.0,994,4.41
+1,Q37,3,"Les documents fournis ne précisent pas si un permis de conduire étranger est valable en France.  
+Pour savoir si votre permis est reconnu, il faut vous renseigner auprès de la préfecture ou de la DREETS.  
+Vous pouvez également consulter le site du ministère des Affaires étrangères pour les exigences spécifiques à votre pays de résidence.",F32833;F38579;F13605;F13605;F1375,1.0,1370,5.77
+1,Q38,1,"Je ne dispose pas d’informations précises dans les documents fournis.  
+En cas de refus du propriétaire de restituer le dépôt de garantie, il est conseillé de contacter la préfecture ou le tribunal d’instance compétent.  
+Vous pouvez également saisir le service de médiation ou le service juridique de votre mairie pour obtenir un accompagnement.  
+Ces organismes pourront vous orienter vers la procédure à suivre et vous aider à faire valoir vos droits.  
+N’hésitez pas à consulter un avocat ou un conseiller juridique spécialisé en droit du logement.",F33453;F33453;F33453;F33453;F33453,0.0,2043,4.53
+1,Q38,2,"Je ne dispose pas d’informations précises dans les documents fournis.  
+En cas de refus du propriétaire de restituer le dépôt de garantie, il est conseillé de contacter la préfecture ou le tribunal d’instance compétent.  
+Vous pouvez également saisir le service de médiation ou le service juridique de votre mairie pour obtenir un accompagnement.  
+Ces organismes pourront vous orienter vers la procédure à suivre et vous aider à faire valoir vos droits.  
+N’hésitez pas à consulter un avocat ou un conseiller juridique spécialisé en droit du logement.",F33453;F33453;F33453;F33453;F33453,0.0,2043,4.69
+1,Q38,3,"Je ne trouve aucune information dans les documents fournis concernant le dépôt de garantie.  
+Dans ce cas, il est conseillé de contacter la préfecture ou le tribunal d'instance compétent pour connaître vos droits et les démarches à suivre.  
+Vous pouvez également vous rapprocher d’un service d’aide juridique ou d’une association de locataires.  
+N’hésitez pas à demander conseil auprès de la CAF ou du Crous si vous êtes étudiant, car ils peuvent orienter vers des ressources juridiques.",F33453;F33453;F33453;F33453;F33453,0.0,1850,0.88
+1,Q39,1,"Je ne sais pas. Pour une définition précise d’une école doctorale, vous pouvez contacter le service des relations internationales de votre université ou le Crous.",F15077;F33865;F1883;F33865;F1883,1.0,1049,0.76
+1,Q39,2,"Je ne sais pas. Vous pouvez contacter le service des études doctorales de votre université ou le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation pour obtenir des informations précises.",F15077;F33865;F1883;F33865;F1883,0.0,1102,0.71
+1,Q39,3,"Je ne sais pas. Pour en savoir plus, consulte le service des études doctorales de ton université ou le Crous.",F15077;F33865;F1883;F33865;F1883,0.0,1308,1.1
+1,Q40,1,"Je ne sais pas comment faire figurer une formation dans l’application « Programs Taught in English ». Pour obtenir des informations précises, je vous conseille de contacter le Crous ou le service international de votre université.",F2861;F2675;F2861;F382;F382,1.0,1491,1.02
+1,Q40,2,"Je ne sais pas.  
+Pour obtenir des informations précises, contactez le service des programmes internationaux de votre université ou le ministère de l’Enseignement supérieur.",F2861;F2675;F2861;F382;F382,1.0,1323,0.72
+1,Q40,3,"Je ne sais pas comment faire figurer une formation dans l’application « Programs Taught in English ».  
+Pour obtenir cette information, je vous conseille de contacter le service des programmes internationaux de votre université ou le service des relations internationales.  
+Vous pouvez également vous adresser au ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation.  
+Ces organismes pourront vous indiquer les démarches et les critères requis.  
+N’hésitez pas à consulter leur site internet ou à prendre rendez‑vous avec un conseiller.",F2861;F2675;F2861;F382;F382,0.0,1371,2.88
+1,Q41,1,"La France propose un enseignement supérieur reconnu mondialement, ce qui facilite la reconnaissance de votre diplôme à l’international [2].  
+Les étudiants étrangers bénéficient d’une couverture santé équivalente à celle des assurés français grâce à la CEAM, ce qui simplifie l’accès aux soins [1].  
+De nombreuses bourses, notamment celles du ministère de l’Enseignement supérieur, permettent de financer vos études en France ou dans d’autres pays du Conseil de l’Europe [4].  
+Les établissements français offrent également des programmes de mobilité internationale et des aides spécifiques pour les étudiants étrangers [3].  
+Enfin, la France dispose d’un réseau d’institutions et de services dédiés aux étudiants étrangers pour faciliter leur intégration académique et sociale [2].",F12859;F2863;F15077;F15077;F35156,0.0,1140,2.24
+1,Q41,2,"Étudier en France vous permet d’être couvert par le régime de santé français grâce à la CEAM, ce qui vous garantit un accès aux soins dans les mêmes conditions que les assurés locaux [1]. Le pays propose un cadre d’inscription clair pour les étudiants étrangers, adapté à votre nationalité et à votre niveau d’études, facilitant votre intégration dans l’enseignement supérieur français [2]. Vous avez accès à des bourses, notamment celles du ministère de l’Enseignement supérieur et des écoles françaises à l’étranger, qui soutiennent les étudiants de licence, master et doctorat ainsi que les chercheurs en mobilité internationale [3][4]. Ces aides vous permettent de poursuivre votre bourse sur critères sociaux même à l’étranger, tout en bénéficiant d’une reconnaissance académique internationale [4]. En somme, la France combine un système de santé accessible, un processus d’inscription structuré et des opportunités de financement pour attirer les étudiants internationaux.",F12859;F2863;F15077;F15077;F35156,0.0,1274,0.98
+1,Q41,3,"La France propose des établissements d’enseignement supérieur reconnus, ce qui garantit la qualité de votre formation.  
+Vous pouvez bénéficier de bourses, notamment celles du ministère de l’enseignement supérieur, qui vous permettent de poursuivre vos études dans un pays du Conseil de l’Europe tout en continuant à percevoir votre aide sur critères sociaux [4].  
+Les écoles françaises à l’étranger offrent également des bourses de courte durée pour des étudiants artistes et chercheurs [3].  
+En tant qu’étudiant étranger, vous êtes couvert par la sécurité sociale française grâce à votre CEAM, ce qui vous assure un accès aux soins dans les mêmes conditions que les assurés français [1].  
+Ces avantages font de la France une destination attractive pour les étudiants internationaux.",F12859;F2863;F15077;F15077;F35156,0.0,1242,0.76
